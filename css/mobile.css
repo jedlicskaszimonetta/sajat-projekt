@@ -8,6 +8,12 @@
         flex-wrap: wrap;
     }
 
+    .seven-answers {
+        display: flex;
+        flex-wrap: wrap;
+        display: none;
+    }
+
     .last-answer {
         flex-wrap: wrap;
         justify-content: center;
