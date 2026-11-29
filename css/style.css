@@ -1,15 +1,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech&display=swap');
 
 main {
     font-family: "Science Gothic", sans-serif;
 }
 
-nav a, a {
+main::selection {
+    background-color: rgba(255, 48, 48, 0.782);
+    color: #fff;
+}
+
+nav a,
+a {
     text-decoration: none;
 }
 
-nav a, .faq-title {
+nav a,
+.faq-title {
     color: #000;
 }
 
@@ -30,7 +38,8 @@ nav a:hover {
     color: #01c401;
 }
 
-.breadcrumbs a:hover, .faq-active {
+.breadcrumbs a:hover,
+.faq-active {
     color: #f90404fb;
 }
 
@@ -40,6 +49,10 @@ nav a:hover {
 
 .faq-btn {
     color: #007f00;
+}
+
+.green {
+    color: #b4feb4a8;
 }
 
 .faq-card.is-open .faq-answer {
@@ -52,10 +65,21 @@ nav a:hover {
         opacity: 0;
         transform: translateY(-10px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+.tech-font {
+    font-family: "Share Tech", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.type-bg {
+    background-color: rgba(98, 206, 98, 0.292);
 }
 
 .bg-microbe {
@@ -66,7 +90,10 @@ nav a:hover {
     background-image: linear-gradient(to bottom, #60000076, #950000c4);
 }
 
-.uveitis-img img, .uveitis-img, .pikkelysomor-img, .faq-card {
+.uveitis-img img,
+.uveitis-img,
+.pikkelysomor-img,
+.faq-card {
     border-radius: 10px;
 }
 
