@@ -1,0 +1,21 @@
+@media (max-width: 1199px) {
+    body {
+        max-width: 1199px;
+        padding: 12px;
+    }
+
+    .almenuk {
+        flex-wrap: wrap;
+    }
+
+    .seven-answers {
+        display: flex;
+        flex-wrap: wrap;
+        display: none;
+    }
+
+    .last-answer {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
