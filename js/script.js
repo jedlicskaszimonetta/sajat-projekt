@@ -1,7 +1,6 @@
 const cards = document.querySelectorAll('.faq-card');
 
 cards.forEach((card) => {
-    const title = card.querySelector('.faq-title');
     const button = card.querySelector('.faq-btn');
     if (!button) return;
 
